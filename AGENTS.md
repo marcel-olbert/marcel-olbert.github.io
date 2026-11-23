@@ -185,9 +185,10 @@ NOTE: Marcel has Google-hosted email on the domain (MX aspmx.l.google.com) — a
 
 ## Connected: Admin knowledge base (added 29 Oct 2026)
 
-Marcel's private project/task base lives at
-`/Users/marcel/Library/CloudStorage/OneDrive-Personal/Agentic Tasks/ProfTasks/Admin`
-(read its `CLAUDE.md` first). Division of truth:
+Marcel's private project/task base is the private GitHub repo `marcel-olbert/profadmin-ai`
+(branch `main`; Mac clone `~/ProfAdmin`; read its `CLAUDE.md` first). Admin writes: `git pull --rebase`
+before editing, commit and push right after, never force-push (rules in its `SYNC.md`).
+Division of truth:
 - **This repo** = public facts (titles, co-authors, links, abstracts, events, media, podcast).
 - **Admin** = private state (paper status, tasks, deadlines, contacts, press/VIP log).
 
@@ -197,7 +198,7 @@ When working in this repo:
   dated line to `projects/outreach/website.md` → `## Log`.
 - When a website TODO above is done or decided, tick it in Admin `projects/outreach/website.md`.
 - Before starting site work, check Admin `INBOX.md` → `## Website proposals` for pending
-  edits; apply only those Marcel approves, then remove them from the inbox.
+  edits; apply only those Marcel approves, then remove them from the inbox (Admin write rule above).
 - Never copy private Admin content (R&R details, grant amounts, unconfirmed events,
   contact details) into the site.
 - Talks: Admin `talks/TALKS.md` is the full private archive; `talks.yaml` here is the curated public list (no internal talks, no research-seminar list — Marcel decided 29 Oct 2026).
