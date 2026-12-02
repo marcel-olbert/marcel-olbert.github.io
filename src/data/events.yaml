@@ -63,6 +63,19 @@
     - src: /assets/events/cobra-2027-maldener.jpg
       caption: Annika Maldener
 
+- title: "COBRA AI & Code Clinic 2.0 — The State of Agentic AI in Empirical Research: Best Practices and Risks"
+  date: "2 December 2026, 15:30–17:30"
+  location: Room O 145, University of Mannheim
+  description: >-
+    Second edition of COBRA's AI & Code Clinic for faculty and researchers, on how
+    agentic AI is changing empirical research and where it goes wrong. I speak on
+    "Risking a Researcher Reputation without AI Output Verification"; Paul Seidel
+    (PhD candidate in finance, University of Mannheim) follows with "Where AI Agents
+    Fail (and How to Spot It)". Followed by a reception in the Hays Forum.
+  links:
+    - label: COBRA events page
+      url: https://www.mannheim-business-school.com/de/the-mannheim-experience/faculty-research/cobra-mannheim-center-for-corporate-behavior-and-regulation-analysis/cobra-events/
+
 - title: "MaFAT Annual Event — Germany in Search of Growth: What Can Private Equity Contribute?"
   date: "29 September 2026"
   location: Room SN 163, University of Mannheim

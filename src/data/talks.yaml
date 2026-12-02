@@ -31,6 +31,14 @@ talks:
     lang: de
     link: /events/
 
+  - date: "2026-12-02"
+    kind: Workshop
+    title: "Risking a Researcher Reputation without AI Output Verification"
+    event: COBRA AI & Code Clinic 2.0
+    location: University of Mannheim
+    link: /events/
+    # slides: /assets/slides/2026-12_cobra-ai-clinic-2.pdf  # approved 2026-12-02 (without the confidential reviewing anecdote); add once the cleaned PDF is compiled
+
   - date: "2026-11-10"
     kind: Lecture
     title: "Die Gans nicht zum Schreien bringen. Steuern für eine wettbewerbsfähige Wirtschaft: Quo vadis Deutschland?"
